@@ -30,7 +30,8 @@ $client = new Client('YOUR_API_KEY');
 $response = $client->execute([
     'lat' => 37.7749,
     'lon' => -122.4194,
-    'date' => '01-16-2026'
+    'date' => '01-16-2026',
+    'local' => true
 ]);
 
 // Print the response
@@ -46,7 +47,7 @@ use APIVerve\Moonrisemoonset\Exceptions\APIException;
 use APIVerve\Moonrisemoonset\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['lat' => 37.7749, 'lon' => -122.4194, 'date' => '01-16-2026']);
+    $response = $client->execute(['lat' => 37.7749, 'lon' => -122.4194, 'date' => '01-16-2026', 'local' => true]);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
