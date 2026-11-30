@@ -18,7 +18,7 @@ def call_moonrisemoonset_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;lat&#x27;: 37.7749, &#x27;lon&#x27;: -122.4194}
+        params &#x3D; {&#x27;lat&#x27;: 37.7749, &#x27;lon&#x27;: -122.4194, &#x27;local&#x27;: true}
 
         headers = {
             'x-api-key': API_KEY

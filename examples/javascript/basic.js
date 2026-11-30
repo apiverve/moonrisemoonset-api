@@ -16,7 +16,8 @@ async function callMoonriseMoonsetAPI() {
     // Query parameters
     const params &#x3D; new URLSearchParams({
             lat: 37.7749,
-            lon: -122.4194
+            lon: -122.4194,
+            local: true
         });
 
     const response = await fetch(`${API_URL}?${params}`, {

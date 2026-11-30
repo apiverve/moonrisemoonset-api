@@ -32,7 +32,8 @@ async function callMoonriseMoonsetAPI() {
     try {
         const params = new URLSearchParams({
             lat: 37.7749,
-            lon: -122.4194
+            lon: -122.4194,
+            local: true
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/moonrisemoonset?${params}`, {
@@ -55,7 +56,7 @@ callMoonriseMoonsetAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/moonrisemoonset?lat=37.7749&lon=-122.4194" \
+curl -X GET "https://api.apiverve.com/v1/moonrisemoonset?lat=37.7749&lon=-122.4194&local=true" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 
