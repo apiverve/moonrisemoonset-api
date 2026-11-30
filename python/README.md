@@ -46,7 +46,8 @@ api = MoonrisemoonsetAPIClient("[YOUR_API_KEY]")
 query = {
     "lat": 37.7749,
     "lon": -122.4194,
-    "date": "01-16-2026"
+    "date": "01-16-2026",
+    "local": true
 }
 
 try:
@@ -88,7 +89,8 @@ Using the API client, you can perform requests to the API.
 query = {
     "lat": 37.7749,
     "lon": -122.4194,
-    "date": "01-16-2026"
+    "date": "01-16-2026",
+    "local": true
 }
 ```
 
@@ -138,7 +140,8 @@ api = MoonrisemoonsetAPIClient("[YOUR_API_KEY]")
 query = {
     "lat": 37.7749,
     "lon": -122.4194,
-    "date": "01-16-2026"
+    "date": "01-16-2026",
+    "local": true
 }
 
 try:
@@ -163,7 +166,8 @@ api = MoonrisemoonsetAPIClient("[YOUR_API_KEY]")
 query = {
     "lat": 37.7749,
     "lon": -122.4194,
-    "date": "01-16-2026"
+    "date": "01-16-2026",
+    "local": true
 }
 
 try:
@@ -201,7 +205,8 @@ from apiverve_moonrisemoonset.apiClient import MoonrisemoonsetAPIClient, Moonris
 query = {
     "lat": 37.7749,
     "lon": -122.4194,
-    "date": "01-16-2026"
+    "date": "01-16-2026",
+    "local": true
 }
 
 # Using context manager ensures proper cleanup
@@ -231,7 +236,8 @@ api = MoonrisemoonsetAPIClient("[YOUR_API_KEY]", debug=True)
 query = {
     "lat": 37.7749,
     "lon": -122.4194,
-    "date": "01-16-2026"
+    "date": "01-16-2026",
+    "local": true
 }
 
 # Debug information will be printed to console
@@ -250,7 +256,8 @@ api = MoonrisemoonsetAPIClient("[YOUR_API_KEY]")
 query = {
     "lat": 37.7749,
     "lon": -122.4194,
-    "date": "01-16-2026"
+    "date": "01-16-2026",
+    "local": true
 }
 
 try:
