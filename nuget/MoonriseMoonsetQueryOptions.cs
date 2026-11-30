@@ -27,5 +27,11 @@ namespace APIVerve.API.MoonriseMoonset
         /// </summary>
         [JsonProperty("date")]
         public string Date { get; set; }
+
+        /// <summary>
+        /// Also return the IANA timezone of the coordinates and moonrise/moonset as local ISO 8601 times
+        /// </summary>
+        [JsonProperty("local")]
+        public bool? Local { get; set; }
     }
 }

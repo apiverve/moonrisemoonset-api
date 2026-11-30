@@ -62,7 +62,8 @@ class Program
         var queryOptions = new MoonriseMoonsetQueryOptions {
             Lat = 37.7749,
             Lon = -122.4194,
-            Date = "01-16-2026"
+            Date = "01-16-2026",
+            Local = true
         };
 
         // Make the API call
@@ -128,7 +129,8 @@ public class Example
         var queryOptions = new MoonriseMoonsetQueryOptions {
             Lat = 37.7749,
             Lon = -122.4194,
-            Date = "01-16-2026"
+            Date = "01-16-2026",
+            Local = true
         };
 
         var response = await apiClient.ExecuteAsync(queryOptions);
@@ -162,7 +164,8 @@ public class Example
         var queryOptions = new MoonriseMoonsetQueryOptions {
             Lat = 37.7749,
             Lon = -122.4194,
-            Date = "01-16-2026"
+            Date = "01-16-2026",
+            Local = true
         };
 
         var response = apiClient.Execute(queryOptions);
@@ -201,7 +204,8 @@ public class Example
         var queryOptions = new MoonriseMoonsetQueryOptions {
             Lat = 37.7749,
             Lon = -122.4194,
-            Date = "01-16-2026"
+            Date = "01-16-2026",
+            Local = true
         };
 
         try
@@ -259,7 +263,8 @@ public class Example
         var queryOptions = new MoonriseMoonsetQueryOptions {
             Lat = 37.7749,
             Lon = -122.4194,
-            Date = "01-16-2026"
+            Date = "01-16-2026",
+            Local = true
         };
 
         try
@@ -302,7 +307,8 @@ apiClient.AddCustomHeader("X-Request-ID", Guid.NewGuid().ToString());
 var queryOptions = new MoonriseMoonsetQueryOptions {
     Lat = 37.7749,
     Lon = -122.4194,
-    Date = "01-16-2026"
+    Date = "01-16-2026",
+    Local = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -330,7 +336,8 @@ apiClient.SetLogger(message =>
 var queryOptions = new MoonriseMoonsetQueryOptions {
     Lat = 37.7749,
     Lon = -122.4194,
-    Date = "01-16-2026"
+    Date = "01-16-2026",
+    Local = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -350,7 +357,8 @@ apiClient.SetRetryDelay(1500);        // Wait 1.5 seconds between retries (defau
 var queryOptions = new MoonriseMoonsetQueryOptions {
     Lat = 37.7749,
     Lon = -122.4194,
-    Date = "01-16-2026"
+    Date = "01-16-2026",
+    Local = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -364,7 +372,8 @@ The API client implements `IDisposable` for proper resource cleanup:
 var queryOptions = new MoonriseMoonsetQueryOptions {
     Lat = 37.7749,
     Lon = -122.4194,
-    Date = "01-16-2026"
+    Date = "01-16-2026",
+    Local = true
 };
 
 using (var apiClient = new MoonriseMoonsetAPIClient("[YOUR_API_KEY]"))
