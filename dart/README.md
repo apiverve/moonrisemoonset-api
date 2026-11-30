@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_moonrisemoonset: ^1.2.6
+  apiverve_moonrisemoonset: ^1.2.7
 ```
 
 Then run:
@@ -36,7 +36,8 @@ void main() async {
     final response = await client.execute({
       'lat': 37.7749,
       'lon': -122.4194,
-      'date': '01-16-2026'
+      'date': '01-16-2026',
+      'local': true
     });
 
     print('Status: ${response.status}');

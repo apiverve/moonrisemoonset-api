@@ -101,16 +101,19 @@ class MoonrisemoonsetRequest {
   double lat;
   double lon;
   String? date;
+  bool? local;
 
   MoonrisemoonsetRequest({
     required this.lat,
     required this.lon,
     this.date,
+    this.local,
   });
 
   Map<String, dynamic> toJson() => {
       'lat': lat,
       'lon': lon,
       if (date != null) 'date': date,
+      if (local != null) 'local': local,
     };
 }

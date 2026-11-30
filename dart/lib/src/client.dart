@@ -52,6 +52,7 @@ final _formatPatterns = {
 /// * [lat] (required) - The latitude of the location [min: -90, max: 90]
 /// * [lon] (required) - The longitude of the location [min: -180, max: 180]
 /// * [date] - The date to get the moonrise and moonset times for (MM-dd-yyyy) [format: date]
+/// * [local] - Also return the IANA timezone of the coordinates and moonrise/moonset as local ISO 8601 times [format: timezone]
 class MoonrisemoonsetClient {
   final String apiKey;
   final String baseUrl;
@@ -62,6 +63,7 @@ class MoonrisemoonsetClient {
     'lat': ValidationRule(type: 'number', required: true, min: -90, max: 90),
     'lon': ValidationRule(type: 'number', required: true, min: -180, max: 180),
     'date': ValidationRule(type: 'string', required: false, format: 'date'),
+    'local': ValidationRule(type: 'boolean', required: false, format: 'timezone'),
   };
 
   MoonrisemoonsetClient(this.apiKey, {
