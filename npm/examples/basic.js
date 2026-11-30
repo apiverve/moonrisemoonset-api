@@ -17,7 +17,8 @@ const api = new moonrisemoonsetAPI({
 var query = {
   lat: 37.7749,
   lon: -122.4194,
-  date: "01-16-2026"
+  date: "01-16-2026",
+  local: false
 };
 
 // Make the API request using callback

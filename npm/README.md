@@ -59,7 +59,8 @@ Using the API is simple. All you have to do is make a request. The API will retu
 var query = {
   lat: 37.7749,
   lon: -122.4194,
-  date: "01-16-2026"
+  date: "01-16-2026",
+  local: false
 };
 
 api.execute(query, function (error, data) {
@@ -81,7 +82,8 @@ You can also use promises to make requests. The API returns a promise that you c
 var query = {
   lat: 37.7749,
   lon: -122.4194,
-  date: "01-16-2026"
+  date: "01-16-2026",
+  local: false
 };
 
 api.execute(query)
@@ -104,7 +106,8 @@ async function makeRequest() {
     var query = {
   lat: 37.7749,
   lon: -122.4194,
-  date: "01-16-2026"
+  date: "01-16-2026",
+  local: false
 };
 
     try {
