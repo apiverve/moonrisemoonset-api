@@ -38,7 +38,8 @@ client = APIVerve::Moonrisemoonset::Client.new(api_key: "YOUR_API_KEY")
 response = client.execute({
   lat: 37.7749,
   lon: -122.4194,
-  date: "01-16-2026"
+  date: "01-16-2026",
+  local: true
 })
 
 # Print the response
@@ -50,7 +51,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ lat: 37.7749, lon: -122.4194, date: "01-16-2026" })
+  response = client.execute({ lat: 37.7749, lon: -122.4194, date: "01-16-2026", local: true })
   puts response["data"]
 rescue APIVerve::Moonrisemoonset::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
